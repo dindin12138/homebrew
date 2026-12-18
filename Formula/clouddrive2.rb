@@ -1,17 +1,17 @@
 class Clouddrive2 < Formula
   desc "CloudDrive2"
   homepage "https://www.clouddrive2.com"
-  version "1.2.1"
+  version "1.2.4"
   license "Proprietary"
 
   #depends_on "macfuse"
   #shasum -a 256 file_path
   if Hardware::CPU.arm?
-    url "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.1/clouddrive-2-macos-aarch64-1.2.1.tgz"
-    sha256 "9b9d09a623cf5e1f65735f7c81dec11e8b4308da1af713b98cb4fd84cb74941e"
+    url "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.4/clouddrive-2-macos-aarch64-1.2.4.tgz"
+    sha256 "173c5dc1e8a582bebddb8952c0005d3c0309441de0b600108ae202ac6c7bcaec"
   else
-    url "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.1/clouddrive-2-macos-x86_64-1.2.1.tgz"
-    sha256 "b4ce9501d0ec6d9072cacd552abc0decd604a93f2411f5e3be1a6ab48cfc2afa"
+    url "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/v1.2.4/clouddrive-2-macos-x86_64-1.2.4.tgz"
+    sha256 "9a3f16d0928ea3a4cb119383a1cb5e0bf586481fb5d638236eb880fe6ffc3688"
   end
 
   def install
